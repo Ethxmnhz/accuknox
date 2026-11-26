@@ -24,7 +24,7 @@ labs are fully docker based with 1 click wireguard vpn connection. user clicks s
 
 1. it took me 1.2 years to make, i developed it, launched it and scaled it, did all things alone from start
 2. many friends joined but they left, i kept building and building in every aspect
-3. i have made a stack that can compete with platforms like tryhackme etc
+3. The most challenging part was coordinating Docker containers, separate lab networks, and WireGuard access so learners  so they could connect to their own environments. 
 
 ---
 
