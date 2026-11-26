@@ -28,7 +28,7 @@ labs are fully docker based with 1 click wireguard vpn connection. user clicks s
 
 ---
 
-## All assignments
+## All assignmentss
 
 | Assignment | What's inside |
 |---|---|
