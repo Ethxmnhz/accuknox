@@ -30,6 +30,6 @@ labs are fully docker based with 1 click wireguard vpn connection. user clicks s
 
 | Assignment | What's inside |
 |---|---|
-| [Assignment 1](assignment-1/) | python code for books api + sqlite, student scores chart, csv to db, and my most complex code |
-| [Assignment 2](assignment-2/) | rating and key components of LLM chatbot |
-| [Assignment 3](assignment-3/) | hackosquad project (same as above) |
+| [Assignment 1](../ASSINGMENT%201/) | python code for books api + sqlite, student scores chart, csv to db, and my most complex code |
+| [Assignment 2](../ASSINGMENT%202/) | rating and key components of LLM chatbot |
+| [Assignment 3](../ASSINGMENT%203/) | hackosquad project (same as above) |
